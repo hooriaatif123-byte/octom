@@ -133,7 +133,7 @@ const tasks = {
 const members = Array.from({ length: 8 }, (_, i) => `https://i.pravatar.cc/40?img=${i + 10}`);
 
 export default function Tasks() {
-  const [showChat, setShowChat] = useState(true);
+  const [showChat] = useState(true);
 
   // Fallback image for broken images
   const handleImageError = (e) => {
@@ -261,7 +261,8 @@ export default function Tasks() {
             <h3 className="text-sm font-semibold text-gray-700 dark:text-gray-200">
               Member (25)
             </h3>
-            <a className="text-xs text-sky-500 hover:underline">View All</a>
+           <button className="text-xs text-sky-500 hover:underline">View All</button>
+
           </div>
           <div className="flex -space-x-3 mb-5">
             {members.slice(0, 7).map((m, i) => (

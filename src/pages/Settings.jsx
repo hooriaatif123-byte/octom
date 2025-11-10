@@ -36,7 +36,7 @@ export default function Settings() {
   const [activeTab, setActiveTab] = useState("My details");
   const [bannerDrag, setBannerDrag] = useState(false);
   const bannerInputRef = useRef(null);
-  const avatarInputRef = useRef(null);
+  
 
   useEffect(() => {
     setForm({ ...saved });
@@ -45,12 +45,6 @@ export default function Settings() {
   const handleField = (key) => (e) =>
     setForm((p) => ({ ...p, [key]: e.target.value }));
 
-  const handleAvatarChange = (e) => {
-    const f = e.target.files && e.target.files[0];
-    if (!f) return;
-    const url = URL.createObjectURL(f);
-    setForm((p) => ({ ...p, avatar: url }));
-  };
 
   const handleBannerChange = (e) => {
     const f = e.target.files && e.target.files[0];
