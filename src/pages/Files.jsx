@@ -158,7 +158,8 @@ export default function Files() {
                 <h3 className="text-xl font-semibold text-gray-800 dark:text-gray-100">
                   Recent Files
                 </h3>
-                <a className="text-sm text-sky-500 hover:underline">View All</a>
+                <button className="text-sm text-sky-500 hover:underline">View All</button>
+
               </div>
 
               <div className="overflow-x-auto">
